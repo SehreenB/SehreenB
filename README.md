@@ -37,7 +37,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[Meducine](https://devpost.com/software/meducine)** | AI health-education platform that adapts lessons to a patient's language and literacy level — 1st place, Harvard HSIL | React Native · Node.js · Express · Supabase · Claude API |
+| **Meducine** | AI health-education platform that adapts lessons to a patient's language and literacy level — 1st place, Harvard HSIL | React Native · Node.js · Express · Supabase · Claude API |
 | **49th** | WhatsApp-based AI settlement assistant for newcomers — 3rd place overall, Hack Canada | WhatsApp · Twilio · Node.js · Gemini · Claude Vision · React · TypeScript |
 | **RearView** | Native iOS driving-practice companion with camera-based head-check detection and automated scoring | Swift · SwiftUI · MapKit · CoreLocation · ARKit · Core Haptics |
 | **Vybe** | Real-time sound-to-haptics accessibility app — 2nd place, Hackville | React Native · Audio DSP |
@@ -64,7 +64,7 @@
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=SehreenB&show_icons=true&hide_border=true&title_color=C94D82&icon_color=C94D82&text_color=333333&bg_color=FFF5F8" width="49%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=SehreenB&hide_border=true&ring=C94D82&fire=C94D82&currStreakLabel=C94D82&background=FFF5F8" width="49%" />
+<img src="https://streak-stats.demolab.com/?user=SehreenB&hide_border=true&ring=C94D82&fire=C94D82&currStreakLabel=C94D82&background=FFF5F8" width="49%" />
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SehreenB&layout=compact&hide_border=true&title_color=C94D82&text_color=333333&bg_color=FFF5F8" width="50%" />
 
