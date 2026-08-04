@@ -48,13 +48,15 @@
 ## Languages & Technologies
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=swift,react,typescript,js,nodejs,express,html,css&theme=light" />
+  <img src="https://skillicons.dev/icons?i=swift,react,typescript,js,nodejs,express,html,css&theme=light" />
 </p>
+
 <p align="left">
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase,python,cpp,c,verilog&theme=light" />
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase,firebase,python,cpp,c,verilog&theme=light" />
 </p>
+
 <p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,figma,vscode,vercel,swiftui,Xcode&theme=light" />
+  <img src="https://skillicons.dev/icons?i=git,github,figma,vscode,vercel,apple,ros,ubuntu&theme=light" />
 </p>
 
 <br/>
