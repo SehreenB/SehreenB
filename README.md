@@ -54,21 +54,8 @@
 <img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase,python,cpp,c,verilog&theme=light" />
 </p>
 <p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,figma,vscode,xcode,vercel&theme=light" />
+<img src="https://skillicons.dev/icons?i=git,github,figma,vscode,vercel,xcode&theme=light" />
 </p>
-
-<br/>
-
-## GitHub Stats
-
-<div align="center">
-
-<img src="https://github-stats-extended.vercel.app/api?username=SehreenB&show_icons=true&hide_border=true&title_color=C94D82&icon_color=C94D82&text_color=333333&bg_color=FFF5F8" width="49%" />
-<img src="https://streak-stats.demolab.com/?user=SehreenB&hide_border=true&ring=C94D82&fire=C94D82&currStreakLabel=C94D82&background=FFF5F8" width="49%" />
-
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=SehreenB&layout=compact&hide_border=true&title_color=C94D82&text_color=333333&bg_color=FFF5F8" width="50%" />
-
-</div>
 
 <br/>
 
