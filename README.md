@@ -54,7 +54,7 @@
 <img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase,python,cpp,c,verilog&theme=light" />
 </p>
 <p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,figma,vscode,vercel,xcode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,figma,vscode,vercel,Xcode&theme=light" />
 </p>
 
 <br/>
